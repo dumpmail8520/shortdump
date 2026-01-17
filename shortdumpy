@@ -1,3 +1,5 @@
 function script.update(dt)
-       ac.broadcastSharedEvent("ngg_auth_status", isAllowed)
+local isAllowed = true 
+
+    ac.broadcastSharedEvent("ngg_auth_status", isAllowed)
 end
